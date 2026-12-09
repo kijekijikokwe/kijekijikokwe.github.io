@@ -15,9 +15,9 @@ theme = "hugo-paper-main"
   # Was a Gravatar email, which rendered the generic identicon fallback.
   avatar = 'https://www.charlottehunter.ca/images/logo-250.jpg'
   name = 'Char'
-  bio = 'Métis Two-Spirit Social Justice Warrior'
+  bio = 'Métis Two-Spirit lawyer, advocate & writer'
   description = "Essays on Métis identity, Two-Spirit advocacy, law, and neurodivergence — by Charlotte Hunter, lawyer and Chair of the Métis Nation of Ontario Two-Spirit Council."
-  homeSubtitle = 'Métis Two-Spirit Social Justice Warrior'
+  homeSubtitle = 'Métis Two-Spirit lawyer, advocate & writer'
   customCSS = ["css/custom.css"]
   # Adds the RSS icon to the header social list (feed already existed at /index.xml).
   rss = true

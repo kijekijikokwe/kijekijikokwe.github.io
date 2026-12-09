@@ -14,7 +14,7 @@ Connaissance pratique du français ontarien (sans vocabulaire spécialisé ni te
 Rudimentary knowledge of Anishinaabemowin and Michif/Métis French
 
 # Memberships and Accreditations
-L1 Licensee, not currently practicing, Law Society of Ontario (2009-present)
+L1 Licensee with part-time practice permission, Law Society of Ontario (2009-present)
 
 Appointed as Notary Public by the Attorney General for Ontario (2010)
 
