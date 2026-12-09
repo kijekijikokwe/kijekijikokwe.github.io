@@ -3,6 +3,7 @@ title: "Resume & CV"
 date: 2025-09-30T16:56:07-04:00
 draft: false
 comments: false
+summary: "Full career CV: legal practice and in-house counsel, consulting, teaching, research, publications, and advocacy — updated December 2026."
 ---
 
 # Communication
@@ -13,7 +14,7 @@ Connaissance pratique du français ontarien (sans vocabulaire spécialisé ni te
 Rudimentary knowledge of Anishinaabemowin and Michif/Métis French
 
 # Memberships and Accreditations
-L1 Licensee, not currently practicing, Law Society of Ontario (2009-present)
+L1 Licensee with part-time practice permission, Law Society of Ontario (2009-present)
 
 Appointed as Notary Public by the Attorney General for Ontario (2010)
 

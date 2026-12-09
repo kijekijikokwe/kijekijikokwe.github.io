@@ -11,12 +11,21 @@ theme = "hugo-paper-main"
   color = 'wheat'
   twitter = 'kijekijikokwe'
   github = 'kijekijikokwe'
-  avatar = 'me@charlottehunter.ca'
+  # Direct image URL (theme passes it through untouched when it contains "http").
+  # Was a Gravatar email, which rendered the generic identicon fallback.
+  avatar = 'https://www.charlottehunter.ca/images/logo-250.jpg'
   name = 'Char'
-  bio = 'Métis Two-Spirit Social Justice Warrior'
-  description = "Professional website of Charlotte Hunter"
-  homeSubtitle = 'Métis Two-Spirit Social Justice Warrior'
+  bio = 'Métis Two-Spirit lawyer, advocate & writer'
+  description = "Essays on Métis identity, Two-Spirit advocacy, law, and neurodivergence — by Charlotte Hunter, lawyer and Chair of the Métis Nation of Ontario Two-Spirit Council."
+  homeSubtitle = 'Métis Two-Spirit lawyer, advocate & writer'
   customCSS = ["css/custom.css"]
+  # Adds the RSS icon to the header social list (feed already existed at /index.xml).
+  rss = true
+  # Fallback Open Graph / share image for pages without their own.
+  images = ["/images/logo-250.jpg"]
+  # Privacy-friendly analytics (https://www.goatcounter.com) — uncomment after
+  # creating a free account; the head partial emits the script when set.
+  # goatcounter = 'charhunter'
 
   [params.giscus]
     repo = "kijekijikokwe/kijekijikokwe.github.io"
@@ -33,13 +42,25 @@ theme = "hugo-paper-main"
 
 [menu]
   [[menu.main]]
+    identifier = "writing"
+    name = "Writing"
+    url = "/posts/"
+    weight = 1
+
+  [[menu.main]]
     identifier = "cv"
     name = "Resume & CV"
     url = "/cv/"
-    weight = 1
-    
+    weight = 2
+
+  [[menu.main]]
+    identifier = "workwithme"
+    name = "Work With Me"
+    url = "/work-with-me/"
+    weight = 3
+
   [[menu.main]]
     identifier = "contact"
     name = "Contact"
     url = "/contact/"
-    weight = 2
+    weight = 4
