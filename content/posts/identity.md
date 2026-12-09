@@ -176,3 +176,5 @@ The correction is short, and I'll give it one more time so it sticks:
 - **Métis Nation of Ontario**, "Historic Métis Communities in Ontario" (summary reports prepared collaboratively with the Government of Ontario). metisnation.org/registry/citizenship/historic-metis-communities-in-ontario
 - **Written Submissions of the Abitibi Inland Métis Community to the Métis National Council Expert Panel** (2024), prepared by the Métis Nation of Ontario with the Government of Ontario — including the 2017 Government of Ontario recognition of the Abitibi Inland Historic Métis Community as a rights-bearing Métis community under *R. v. Powley*.
 - **Royal Commission on Aboriginal Peoples**, *Report of the Royal Commission on Aboriginal Peoples: Perspectives and Realities*, vol. 4, at pp. 199–202, 241, 243 (quoted in *Powley* at para. 10).
+
+{{< disclaimer >}}

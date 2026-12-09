@@ -8,3 +8,20 @@
   border-bottom: none;
   margin-bottom: 0;
 }
+
+/* Standing disclaimer shown at the end of posts (layouts/shortcodes/disclaimer.html) */
+.disclaimer {
+  margin-top: 3rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid rgba(200, 150, 60, 0.55);
+  border-radius: 0.5rem;
+  background: rgba(0, 0, 0, 0.04);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.disclaimer p {
+  margin: 0;
+}
+

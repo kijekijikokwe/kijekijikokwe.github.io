@@ -3,6 +3,7 @@ title: "Current Work"
 date: 2026-10-07T10:30:59-04:00
 draft: false
 comments: false
+summary: "In-House Counsel for Keepers of the Circle; Chair of the MNO Two-Spirit Council; advocacy, education, and community roles past and present."
 ---
 
 I am currently In-House Counsel for Temiskaming Native Women's Support Group (aka [Keepers of the Circle](https://www.keepersofthecircle.com)), their divisions (such as [Mino M'shki-ki Indigenous Health Team](https://minomshkiki.ca)), and subsidiary companies.

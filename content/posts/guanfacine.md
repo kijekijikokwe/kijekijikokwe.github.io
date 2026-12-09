@@ -29,3 +29,5 @@ If you're thinking about trying guanfacine, it's important to talk with your doc
 It’s also not a standalone solution. For me, it’s one part of a broader toolkit that includes therapy, a consistent bedtime routine, and environmental adjustments like noise-canceling headphones.  
 
 If you're someone who feels too "wired" at night on stimulants, guanfacine might be worth discussing with your clinician as a way to smooth out the emotional turbulence and help you rest.  
+
+{{< disclaimer >}}

@@ -3,6 +3,7 @@ title: "Resume & CV"
 date: 2025-09-30T16:56:07-04:00
 draft: false
 comments: false
+summary: "Full career CV: legal practice and in-house counsel, consulting, teaching, research, publications, and advocacy — updated December 2026."
 ---
 
 # Communication
