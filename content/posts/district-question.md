@@ -1,7 +1,7 @@
 ---
 title: "Rights-Bearing Is Not a Rank"
 date: 2026-12-10T09:00:00-05:00
-draft: true
+draft: false
 tags: [Métis, MNO, constitution, self-government, Powley, Two-Spirit, Ontario]
 summary: "Why I support adopting the MNO draft constitution exactly as written — and how we answer southern citizens' fear of second-class citizenship without reopening a word of it."
 ---
