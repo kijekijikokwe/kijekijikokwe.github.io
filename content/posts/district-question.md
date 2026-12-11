@@ -3,72 +3,64 @@ title: "Rights-Bearing Is Not a Rank"
 date: 2026-12-10T09:00:00-05:00
 draft: true
 tags: [Métis, MNO, constitution, self-government, Powley, Two-Spirit, Ontario]
-summary: "Our draft constitution states a true thing about history in a way that sounds like a false thing about belonging. Here is how to fix the wording without touching the facts — and put the question honestly to the nation."
+summary: "Why I support adopting the MNO draft constitution exactly as written — and how we answer southern citizens' fear of second-class citizenship without reopening a word of it."
 ---
 
 There is a sentence coming out of our draft constitution that is following southern Métis citizens around:
 
 > "My district is not rights-bearing."
 
-Last time I wrote about a sentence like this, it was one our people heard from outsiders — the "seven generations" taunt. This one is harder to carry, because we are about to write it to ourselves. And I want to be equally plain about both halves of it, because both deserve honesty.
+And there is an older sentence that has been following small communities like mine around for much longer:
 
-## The facts are real, and I will not pretend otherwise
+> "Abitibi Inland is too small to survive."
 
-Section 35 rights are held by *communities* — specific collectivities with specific territories — not by every place a Métis person now lives. That is the entire holding of *Powley*, and it is how Ontario's and Canada's agreements with us actually work:
+I have thought about those two sentences all fall, through the consultations on the draft. And I have landed somewhere that may surprise people on both sides: **the draft constitution is right as written, it should be adopted without reopening its architecture — and the way to answer the first sentence is not to amend the document. It is to explain what it already says, and then to govern by it generously.**
+
+## The historical record prevails, and we should be glad
+
+Section 35 rights are held by *communities* — specific collectivities with specific territories — not by every place a Métis person now lives. That is the entire holding of *Powley*, and it is how our agreements actually work:
 
 - The Supreme Court recognized the Historic Métis Community around Sault Ste. Marie in 2003.
-- After a decade of joint historical research, the MNO and Ontario together identified seven historic Métis communities in 2017 — Rainy River/Lake of the Woods, Northern Lake Superior, Huron-Superior, Georgian Bay, **Abitibi Inland**, Mattawa/Ottawa River, and Killarney. These are the communities the evidence supported at the time.
-- Our harvesting agreements (2004 and 2018) work because of those communities. A harvester's card requires demonstrated ancestral connection to one of them, and the harvest happens in *that* territory.
-- The self-government agreements with Canada (2019 and 2023) and the Registry Review that preceded them are built on that same foundation.
+- After a decade of joint historical research — more than twenty-five reports, thousands of documents, historians and genealogists on both sides — the MNO and Ontario identified the seven historic Métis communities in 2017: Rainy River/Lake of the Woods, Northern Lake Superior, Huron-Superior, Georgian Bay, **Abitibi Inland**, Mattawa/Ottawa River, and Killarney.
+- The MNO specifically examined other areas, like the Kawarthas and parts of the Ottawa River, and the evidence — assessed jointly — did not support historic communities there. That wasn't politics. That was the record.
+- Our harvesting agreements (2004, 2018), the Registry Review, and the 2019 and 2023 self-government agreements with Canada all rest on that foundation. Canada now recognizes us as a government representing a rights-holding collectivity *because* we were honest about which communities hold which rights.
 
-My own people, the Historic Abitibi Inland Métis Community, are rights-bearing because our ancestors built communities at Frederick House, Abitibi House, Kenogamissi, Flying Post, and Mattagami, and kept them alive under the Indian Act's shadow. That is a fact about land, lineage, and history. A constitution that blurred it would be a house on a false foundation, and the first court or negotiation table would find the crack.
+My own people, the Historic Abitibi Inland Métis Community, are rights-bearing because our ancestors built communities at Frederick House, Abitibi House, Kenogamissi, Flying Post, and Mattagami, and kept them alive under the Indian Act's shadow. The southern districts have real Métis populations, deep family histories, and full claim to nationhood — but on the evidence so far, not a communal harvesting right. I know some citizens want the draft to say otherwise. I won't pretend I'm sad about what the record excludes; but I am glad the MNO built a constitution on evidence a court can withstand, rather than on wishful inclusion that opposing counsel would spend a generation taking apart. A house on a false foundation doesn't shelter anyone.
 
-So the draft is not wrong. But it is not finished either.
+## Why "as drafted" matters — it's survival, not stubbornness
 
-## A description is not a rank
+Here is the part southern consultations have not centered: **this constitution is what protects small communities like mine.**
 
-Here is the problem in one line: the draft takes a **true sentence about where rights live** and lets it stand in a document that reads like a **false sentence about who belongs**.
+Abitibi Inland is small. Under the draft's governance structure, a chartered community council takes around 300 citizens to form — and my home communities may not meet that bar on our own numbers. We are grandfathered in as drafted. Open the architecture to "fix" the district question and everything reopens: thresholds, grandfathering, the harvesting provisions, the very identity of the collectivity Canada signed two agreements with. A 2027 ratification vote spent re-litigating the map is a constitution that may not come back. For a historic community that nearly didn't survive the last century, "the document that protects us passes intact" is not a nice-to-have. It is the point.
 
-Three different questions are collapsing into the phrase "rights-bearing":
+## But the wound in the first sentence is real — and it has non-constitutional answers
 
-1. **Citizenship** — who is one of us? The Registry answers that. Full stop. The Statement of Principles already says every current citizen becomes a citizen of the future government, no tiers.
-2. **Rights-holding** — which of our collectivities holds which section 35 rights over which lands? The historic communities answer that. Territory, evidence, law.
-3. **Representation and benefit** — how does the nation decide, and who shares in what the nation earns? Every citizen answers that together. Equal, by definition.
+I chair the Métis Nation of Ontario Two-Spirit Council, which spans every region and district. I watch carefully when a legal distinction starts functioning as an identity line — when "special interests" becomes the polite word for citizens organizing on their grievance. The draft must not be changed; the *framing* around it must be, and the promises we make alongside it. So let me be precise about what "rights-bearing" does and does not mean.
 
-"Rights-bearing" is a word about questions 1 through 3 tangled into one knot. Untangle it, and the southern citizen's sentence changes completely. They are a full citizen (1); they do not personally hold Abitibi harvesting rights (2) — neither does an Abitibi citizen *personally*, the community holds them in trust; and they vote, run, speak, and share in the nation's wealth exactly as I do (3). The Statement of Principles sees this already: it requires our structures to represent "citizens who live outside the traditional territory of the Métis Communities." The draft constitution needs to build to that instruction, not just record it.
+**1. The document already grants full citizenship — read it back to yourselves.** The Statement of Principles is explicit: every current Registry citizen becomes a citizen of the future government, no tiers (Principle 18); ancestral connection to a specific community is required only to *exercise a particular land-based right* (Principle 21(c)); and the governance structures must represent "citizens who live outside the traditional territory" (Principle 23(a)). A Toronto citizen votes, runs, speaks, sits at the Assembly, and co-owns the nation's future on identical terms. Rights-bearing describes stewardship structures. It has never described classes of citizens, and amending words to say so wouldn't be necessary — because that is what the words *already* say.
 
-Why it matters right now: our national institutions — the Two-Spirit Council above all, which I have the honour to chair — span every region and district. When a constitution hard-codes an asymmetry without softening machinery, those bodies start splitting along the seam, and "special interests" becomes the word we use for a wound. And we get one shot at this language: whatever we ratify in 2027 comes with an amending formula designed to be slow.
+**2. Rights-bearing is a trust, not a title.** Each historic community holds its section 35 rights the way an Elder holds family land: in trust for all the children — including the children who live in Toronto now. When Abitibi harvesters' rights are honored in court or at a negotiation table, the win belongs to the Nation that raised those harvesters, whose Registry, genealogists, Elders, and dues made the case possible. Southern citizens are not outside that structure. They are the nation the structure serves.
 
-## The resolution is architecture, not apology
+**3. The map of the future is not closed, and no amendment is needed to keep it open.** The MNO's own historic-communities page states that identification "does not limit the potential of other historic Métis communities being identified" as research matures. If the evidence someday supports a historic community elsewhere in Ontario, that is a finding historians and the Assembly can adopt through existing processes — not a constitutional crisis. Districts don't need the document changed to deserve the possibility of new evidence; they need the research to keep going, which it is.
 
-Six provisions. None of them touches the facts of history; all of them finish the sentence.
+**4. Territorial rights, national dividends.** The revenue and recognition that flow from harvesting agreements and consultation protocols should be administered so every region and district sees the nation's rights in its programs and services. That is a fiscal-design commitment inside the constitution's existing financial-management principles — not a dilution of who holds rights. A nation that shares its wealth well is never accused for long of ranking its people.
 
-**1. A citizenship-equality clause.** One Registry, one standing. Every citizen holds full political rights — vote, candidacy, participation in national institutions — regardless of residence or ancestral community. The constitution should say in plain words that *rights-bearing describes stewardship structures, never classes of citizens.*
+**5. Protect the national bodies — the Two-Spirit Council above all.** Identity institutions are constituted across regions and districts, and they must stay that way. The region/district line is a line about land-based stewardship; letting it become a seam inside the Two-Spirit Council or the youth and Elders' bodies would be choosing a wound the document never made. We are not seams.
 
-**2. Say what rights-bearing actually is: a trust, not a title.** Each historic community holds its section 35 rights the way an Elder holds family land — in trust for the children, including the children who live in Toronto now. Stewardship governs *who exercises* the land-based right (as our harvesting rules already do); nationhood governs *who owns the future it opens.*
+## Ratify what protects us — then be equal to it
 
-**3. The open-map clause.** The MNO's own historic-communities page states that the 2017 identification "does not limit the potential of other historic Métis communities being identified" or of expansion as research matures — and Ontario is committed to reviewing new evidence. Then the constitution must not freeze a 2017 snapshot as eternity. Build the path in: an independent Historic Communities Review Panel (historians, genealogists, Elders — we already have this machinery from the Registry Review), recommending to a ratification mechanism at the Assembly of Nations, so that a district whose history is verified *steps up without reopening the constitution or litigating into visibility.* Southern Métis — including descendants of the Batoche exiles who lived out their years near Toronto — should not need a court case to be believed by their own nation.
+The Statement of Prime Purpose quotes Riel from 1885: "A new people, with a new identity, has come upon the stage of the theatre of the world." Its aims include establishing democratic institutions and the full participation of all Métis in the Nation. This draft does the harder, braver version of both: it founds our government on the historical record instead of convenience — and it leaves every citizen's standing untouched.
 
-**4. Share the benefits: territorial rights, national dividends.** Harvest agreements, consultation protocols, and benefit agreements generate real revenue for the whole nation. Put that in the treasury under a formula: operational support for the stewardship communities **plus equalization** so every region and district sees the nation's rights in its services and programs. Canada learned this trick in 1867 and 1982 — hydro revenues flow from Quebec's territory to Manitoba's books, and nobody calls Manitobans second-class. A nation that cannot share its own wealth will spend its fortune sharing its own fights.
+So: adopt it as drafted. Abitibi Inland's survival depends on that. And then answer the southern citizen's sentence the way a government answers, not the way a constitution does — with full citizenship visibly honored, with benefits that travel from territorial rights to every district, with research that stays open, and with councils like ours kept whole across the line.
 
-**5. Protect the national bodies.** Two-Spirit Council, Elders and Youth Councils, veterans — constituted nationally, with seats at the Assembly guaranteed independently of the region/district structure. Identity institutions organized along territorial seams will divide the nation at its seams. We are not seams.
-
-**6. Ratify honestly.** For the 2027 vote: a double majority (nationwide plus a majority of communities *and* districts), a non-derogation clause — *no interpretation of this constitution may diminish the standing of any citizen* — and a plain-language issues note before the vote so nobody discovers the asymmetry after it is entrenched. If a district votes against because it reads itself as lesser, that is information, not obstinance; the fix is the wording, not the voter.
-
-## What "surpassing" the Statement of Prime Purpose means
-
-The SPP quotes Riel from 1885: "A new people, with a new identity, has come upon the stage of the theatre of the world." Its aims include establishing democratic institutions and "the full participation of all Métis in the Métis Nation." To write a modern Indigenous constitution that honors the evidence about our seven historic communities *and* leaves no citizen standing in the doorway — that is not revising the Prime Purpose. That is finally being equal to it.
-
-Abitibi Inland is rights-bearing because our people were there. No citizen is second-class, because our people are everywhere.
-
-The constitution can hold both sentences. It has to.
+*Abitibi Inland is rights-bearing because our people were there. No citizen is second-class, because our people are everywhere. The constitution holds the first truth; we hold the second — in how we govern.*
 
 ---
 
 **Sources**
 
 - **Métis Nation of Ontario**, *Statement of Prime Purpose* (1993), including the 1885 Louis Riel quotation and the aims of "establish[ing] democratic institutions" and "encourag[ing] the full participation of all Métis in the Métis Nation." metisnation.org
-- **MNO Provisional Council**, *Statement of Principles for Consultation on an MNO Constitution* (2025), esp. Principle 18 (citizenship), Principle 21(c) (ancestral connection for land-related rights), Principle 23(a) (representation of citizens outside traditional territories), and Factsheet #3 (the Métis Communities in Ontario).
+- **MNO Provisional Council**, *Statement of Principles for Consultation on an MNO Constitution* (2025), esp. Principle 18 (citizenship), Principle 21(c) (ancestral connection for land-related rights), Principle 23(a) (representation of citizens outside traditional territories), and Factsheet #3 (the Métis Communities in Ontario, including the Kawartha/Ottawa River assessments).
 - **Ontario & MNO**, joint identification of historic Métis communities (2017); *Identification of Historic Métis Communities in Ontario* (backgrounder), news.ontario.ca — including the commitment to consider additional historic research.
 - **MNO**, *Historic Métis Communities in Ontario* summary reports — identification "does not limit the potential of other historic Métis communities being identified."
 - **R. v. Powley**, 2003 SCC 43; MNO–Ontario Métis Harvesting Agreements (2004, 2018).
